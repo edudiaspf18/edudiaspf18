@@ -7,12 +7,11 @@ Anápolis, GO · Winner Tecnologia
 
 Interfaces claras e rápidas, do Figma ao código.
 
-[**Portfólio ↗**](https://portifolio-eduardo-dias.vercel.app/pt) · [**Currículo (PDF) ↗**](https://portifolio-eduardo-dias.vercel.app/curriculo-eduardo-dias-pt.pdf)
-
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-eduardo--dias-18181b?style=for-the-badge&logo=vercel&logoColor=white)](https://portifolio-eduardo-dias.vercel.app/pt)
-[![E-mail](https://img.shields.io/badge/E--mail-dududiaspf%40gmail.com-18181b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dududiaspf@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-eduardodias--dev-18181b?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/eduardodias-dev)
-[![Instagram](https://img.shields.io/badge/Instagram-%40dudu__diaspf-18181b?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/dudu_diaspf/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-18181b?style=for-the-badge&logo=vercel&logoColor=white)](https://portifolio-eduardo-dias.vercel.app/pt)
+[![Currículo em PDF](https://img.shields.io/badge/Curr%C3%ADculo-18181b?style=for-the-badge&logo=readdotcv&logoColor=white)](https://portifolio-eduardo-dias.vercel.app/curriculo-eduardo-dias-pt.pdf)
+[![E-mail](https://img.shields.io/badge/E--mail-18181b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dududiaspf@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181b?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/eduardodias-dev)
+[![Instagram](https://img.shields.io/badge/Instagram-18181b?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/dudu_diaspf/)
 
 </div>
 
@@ -27,6 +26,31 @@ Comecei pela base: montagem de computadores, redes e suporte técnico. Cinco ano
 - **Estudando:** IA aplicada ao desenvolvimento, com Claude Code, Claude API e Agent SDK.
 - **Cursando:** Engenharia de Software na UniEVANGÉLICA, 5º período.
 
+## Vitrine
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<img src="assets/zelo.png" alt="Tela de entrada do Zelo" />
+<br />
+<strong>Zelo</strong><br />
+<sub>Sistema para oficinas e estéticas automotivas</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://winnertecnologia.com.br"><img src="assets/winner-tech.jpg" alt="Página inicial da Winner Tech" /></a>
+<br />
+<strong>Winner Tech</strong><br />
+<sub>Site institucional com os sistemas da casa</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://portifolio-eduardo-dias.vercel.app/pt"><img src="assets/portfolio.jpg" alt="Página inicial do portfólio" /></a>
+<br />
+<strong>Portfólio</strong><br />
+<sub>Bilíngue, com tema claro e escuro</sub>
+</td>
+</tr>
+</table>
+
 ## Em destaque
 
 | Projeto | O que é | Stack |
@@ -37,39 +61,6 @@ Comecei pela base: montagem de computadores, redes e suporte técnico. Cinco ano
 | **[lp-esther-duarte](https://github.com/edudiaspf18/lp-esther-duarte)** · [site](https://lp-esther-duarte.vercel.app) | Landing de nutrição online com SEO, GA4, cookies e agendamento por WhatsApp. | Next.js, TypeScript, Tailwind, Playwright |
 | **[lp-evelyn-rafaela](https://github.com/edudiaspf18/lp-evelyn-rafaela)** · [site](https://lp-evelyn-rafaela.vercel.app) | Landing de nutrição com foco em conversão e deploy documentado. | Next.js, TypeScript, Tailwind, Playwright |
 | **[charles-veiculos-landing](https://github.com/edudiaspf18/charles-veiculos-landing)** · [site](https://charles-veiculos.vercel.app) | Landing de seminovos em Anápolis, GO. | Next.js, TypeScript, Tailwind |
-
-## Experiência
-
-| Período | Cargo | Empresa |
-| :--- | :--- | :--- |
-| **mar/2025 – hoje** | Desenvolvedor Front-End Júnior | Winner Tecnologia |
-| 2021 – mar/2025 | Auxiliar de TI | BAAN · Força Aérea Brasileira |
-| 2020 – mar/2025 | Técnico de TI | Winner Tecnologia |
-
-**Front-End Júnior:** interfaces web com UX/UI e Figma, landing pages, sites e e-commerces, com SEO, GA4/GTM, LGPD e integração com WhatsApp e Pix.
-**Técnico e Auxiliar de TI:** montagem de computadores, cabeamento estruturado, atendimento primário e suporte à infraestrutura.
-
-## Formação
-
-- **Engenharia de Software** · UniEVANGÉLICA · previsão jun/2028
-- **Técnico em Informática para Internet** · CPET · 2022–2023
-- **AI Engineering** · especialização iniciada em set/2026
-- **Scrum Foundation** · concluído
-
-## Stack
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php,wordpress,figma&theme=dark" alt="Uso no dia a dia" />
-<br />
-<img src="https://skillicons.dev/icons?i=ts,nextjs,postgres,playwright,vercel,git&theme=dark" alt="Aprofundando e ferramentas" />
-</p>
-
-| | |
-| :--- | :--- |
-| **Uso no dia a dia** | HTML5, CSS3, JavaScript, React, Tailwind CSS, shadcn/ui, PHP, WordPress, Figma, Claude Code |
-| **Marketing técnico** | SEO, Google Analytics 4, Google Tag Manager |
-| **Estudando agora** | TypeScript, Next.js, React Native, Claude API, Agent SDK |
-| **Noções** | Power BI, Office, C |
 
 ## Produtos em desenvolvimento
 
@@ -90,6 +81,39 @@ Comecei pela base: montagem de computadores, redes e suporte técnico. Cinco ano
 - **Dra. Cecília Fontoura:** landing de biomedicina estética.
 
 Código fechado por contrato.
+
+## Stack
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,php,wordpress,figma&theme=dark" alt="Uso no dia a dia" />
+<br />
+<img src="https://skillicons.dev/icons?i=ts,nextjs,postgres,vercel,git&theme=dark" alt="Aprofundando e ferramentas" />
+</p>
+
+| Nível | Tecnologias |
+| :--- | :--- |
+| **Uso no dia a dia** | HTML5, CSS3, JavaScript, React, Tailwind CSS, shadcn/ui, PHP, WordPress, Figma, Claude Code |
+| **Marketing técnico** | SEO, Google Analytics 4, Google Tag Manager |
+| **Estudando agora** | TypeScript, Next.js, React Native, Claude API, Agent SDK |
+| **Noções** | Power BI, Office, C |
+
+## Experiência
+
+| Período | Cargo | Empresa |
+| :--- | :--- | :--- |
+| **mar/2025 – hoje** | Desenvolvedor Front-End Júnior | Winner Tecnologia |
+| 2021 – mar/2025 | Auxiliar de TI | BAAN · Força Aérea Brasileira |
+| 2020 – mar/2025 | Técnico de TI | Winner Tecnologia |
+
+**Front-End Júnior:** interfaces web com UX/UI e Figma, landing pages, sites e e-commerces, com SEO, GA4/GTM, LGPD e integração com WhatsApp e Pix.
+**Técnico e Auxiliar de TI:** montagem de computadores, cabeamento estruturado, atendimento primário e suporte à infraestrutura.
+
+## Formação
+
+- **Engenharia de Software** · UniEVANGÉLICA · previsão jun/2028
+- **Técnico em Informática para Internet** · CPET · 2022–2023
+- **AI Engineering** · especialização iniciada em set/2026
+- **Scrum Foundation** · concluído
 
 ## GitHub
 
