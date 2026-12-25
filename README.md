@@ -28,49 +28,29 @@ Comecei pela base: montagem de computadores, redes e suporte técnico. Cinco ano
 
 ## Vitrine
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<img src="assets/zelo.png" alt="Tela de entrada do Zelo" />
-<br />
-<strong>Zelo</strong><br />
-<sub>Sistema para oficinas e estéticas automotivas</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://winnertecnologia.com.br"><img src="assets/winner-tech.jpg" alt="Página inicial da Winner Tech" /></a>
-<br />
-<strong>Winner Tech</strong><br />
-<sub>Site institucional com os sistemas da casa</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://portifolio-eduardo-dias.vercel.app/pt"><img src="assets/portfolio.jpg" alt="Página inicial do portfólio" /></a>
-<br />
-<strong>Portfólio</strong><br />
-<sub>Bilíngue, com tema claro e escuro</sub>
-</td>
-</tr>
-</table>
+<p align="center">
+<img src="assets/zelo.png" alt="Tela de entrada do Zelo" width="270" />
+<a href="https://winnertecnologia.com.br"><img src="assets/winner-tech.jpg" alt="Página inicial da Winner Tech" width="270" /></a>
+<a href="https://portifolio-eduardo-dias.vercel.app/pt"><img src="assets/portfolio.jpg" alt="Página inicial do portfólio" width="270" /></a>
+</p>
+<p align="center"><sub><strong>Zelo</strong> (oficinas e estéticas) · <strong>Winner Tech</strong> (site institucional) · <strong>Portfólio</strong> (PT/EN)</sub></p>
 
 ## Em destaque
 
-| Projeto | O que é | Stack |
-| :--- | :--- | :--- |
-| **[portifolio](https://github.com/edudiaspf18/portifolio)** · [site](https://portifolio-eduardo-dias.vercel.app/pt) | Portfólio bilíngue PT/EN com tema claro/escuro, SEO completo, currículo em PDF gerado e testes e2e. | Next.js 16, React 19, TypeScript, Tailwind v4, next-intl, Playwright |
-| **[bora](https://github.com/edudiaspf18/bora)** | Plataforma multi-loja de cardápio digital e pedidos, com autenticação, banco relacional e CI. | Next.js 15, TypeScript, PostgreSQL, Drizzle, Zod, Vitest, Playwright |
-| **[winner-tech](https://github.com/edudiaspf18/winner-tech)** · [site](https://winnertecnologia.com.br) | Site institucional da Winner Tech: sistemas próprios (Zelo, Alfa, Lume e Laço) e sites sob medida. | Next.js 16, React 19, TypeScript, Tailwind v4, GSAP, Three.js |
-| **[lp-esther-duarte](https://github.com/edudiaspf18/lp-esther-duarte)** · [site](https://lp-esther-duarte.vercel.app) | Landing de nutrição online com SEO, GA4, cookies e agendamento por WhatsApp. | Next.js, TypeScript, Tailwind, Playwright |
-| **[lp-evelyn-rafaela](https://github.com/edudiaspf18/lp-evelyn-rafaela)** · [site](https://lp-evelyn-rafaela.vercel.app) | Landing de nutrição com foco em conversão e deploy documentado. | Next.js, TypeScript, Tailwind, Playwright |
-| **[charles-veiculos-landing](https://github.com/edudiaspf18/charles-veiculos-landing)** · [site](https://charles-veiculos.vercel.app) | Landing de seminovos em Anápolis, GO. | Next.js, TypeScript, Tailwind |
+- **[portifolio](https://github.com/edudiaspf18/portifolio)** · [site](https://portifolio-eduardo-dias.vercel.app/pt): Portfólio bilíngue PT/EN com tema claro/escuro, SEO completo, currículo em PDF gerado e testes e2e.<br /><sub>Next.js 16, React 19, TypeScript, Tailwind v4, next-intl, Playwright</sub>
+- **[bora](https://github.com/edudiaspf18/bora)**: Plataforma multi-loja de cardápio digital e pedidos, com autenticação, banco relacional e CI.<br /><sub>Next.js 15, TypeScript, PostgreSQL, Drizzle, Zod, Vitest, Playwright</sub>
+- **[winner-tech](https://github.com/edudiaspf18/winner-tech)** · [site](https://winnertecnologia.com.br): Site institucional da Winner Tech: sistemas próprios (Zelo, Alfa, Lume e Laço) e sites sob medida.<br /><sub>Next.js 16, React 19, TypeScript, Tailwind v4, GSAP, Three.js</sub>
+- **[lp-esther-duarte](https://github.com/edudiaspf18/lp-esther-duarte)** · [site](https://lp-esther-duarte.vercel.app): Landing de nutrição online com SEO, GA4, cookies e agendamento por WhatsApp.<br /><sub>Next.js, TypeScript, Tailwind, Playwright</sub>
+- **[lp-evelyn-rafaela](https://github.com/edudiaspf18/lp-evelyn-rafaela)** · [site](https://lp-evelyn-rafaela.vercel.app): Landing de nutrição com foco em conversão e deploy documentado.<br /><sub>Next.js, TypeScript, Tailwind, Playwright</sub>
+- **[charles-veiculos-landing](https://github.com/edudiaspf18/charles-veiculos-landing)** · [site](https://charles-veiculos.vercel.app): Landing de seminovos em Anápolis, GO.<br /><sub>Next.js, TypeScript, Tailwind</sub>
 
 ## Produtos em desenvolvimento
 
-| Produto | O que é | Stack |
-| :--- | :--- | :--- |
-| **Zelo** | Sistema para oficinas e estéticas automotivas: entrada do veículo com fotos, orçamento por link, ordem de serviço, nota fiscal e app Android. | Laravel, React, TypeScript, PostgreSQL, Expo |
-| **Lume** | Gestão para salão de beleza: agenda, cobrança e horário marcado pelo link da bio. | PHP, PostgreSQL, PWA |
-| **Laço** | Fidelidade white-label com app do cliente e do frentista, painel admin e VIP via Pix. | Next.js, Expo, Fastify, Prisma, PostgreSQL |
-| **Selo** | Cartão fidelidade digital na Apple e na Google Wallet, com painel do lojista. Protótipo. | Figma |
-| **Caminu** | App acadêmico de roteiros de viagem com IA, acessível para PcD e pet friendly. | React Native, TypeScript |
+- **Zelo**: Sistema para oficinas e estéticas automotivas: entrada do veículo com fotos, orçamento por link, ordem de serviço, nota fiscal e app Android.<br /><sub>Laravel, React, TypeScript, PostgreSQL, Expo</sub>
+- **Lume**: Gestão para salão de beleza: agenda, cobrança e horário marcado pelo link da bio.<br /><sub>PHP, PostgreSQL, PWA</sub>
+- **Laço**: Fidelidade white-label com app do cliente e do frentista, painel admin e VIP via Pix.<br /><sub>Next.js, Expo, Fastify, Prisma, PostgreSQL</sub>
+- **Selo**: Cartão fidelidade digital na Apple e na Google Wallet, com painel do lojista. Protótipo.<br /><sub>Figma</sub>
+- **Caminu**: App acadêmico de roteiros de viagem com IA, acessível para PcD e pet friendly.<br /><sub>React Native, TypeScript</sub>
 
 ## Projetos para clientes
 
