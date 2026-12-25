@@ -9,6 +9,7 @@ Interfaces claras e rápidas, do Figma ao código.
 
 [**Portfólio ↗**](https://portifolio-eduardo-dias.vercel.app/pt) · [**Currículo (PDF) ↗**](https://portifolio-eduardo-dias.vercel.app/curriculo-eduardo-dias-pt.pdf)
 
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-eduardo--dias-18181b?style=for-the-badge&logo=vercel&logoColor=white)](https://portifolio-eduardo-dias.vercel.app/pt)
 [![E-mail](https://img.shields.io/badge/E--mail-dududiaspf%40gmail.com-18181b?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dududiaspf@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-eduardodias--dev-18181b?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/eduardodias-dev)
 [![Instagram](https://img.shields.io/badge/Instagram-%40dudu__diaspf-18181b?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/dudu_diaspf/)
@@ -19,7 +20,7 @@ Interfaces claras e rápidas, do Figma ao código.
 
 ## Sobre
 
-Comecei pela base: montagem de computadores, redes e suporte técnico. Cinco anos resolvendo problema de usuário real me ensinaram a projetar para quem usa. Hoje construo landing pages, sites, e-commerces e produtos web para clientes reais, com prazo e entrega.
+Comecei pela base: montagem de computadores, redes e suporte técnico. Cinco anos resolvendo problema de usuário real me ensinaram a projetar para quem usa. Hoje construo landing pages, sites, e-commerces e sistemas para clientes reais, com prazo e entrega, na Winner Tech e como freelancer.
 
 - **Domino:** HTML, CSS, JavaScript, React, Tailwind CSS, PHP e WordPress, direto no código.
 - **Aprofundando:** TypeScript e Next.js (App Router, SEO e performance).
@@ -32,10 +33,10 @@ Comecei pela base: montagem de computadores, redes e suporte técnico. Cinco ano
 | :--- | :--- | :--- |
 | **[portifolio](https://github.com/edudiaspf18/portifolio)** · [site](https://portifolio-eduardo-dias.vercel.app/pt) | Portfólio bilíngue PT/EN com tema claro/escuro, SEO completo, currículo em PDF gerado e testes e2e. | Next.js 16, React 19, TypeScript, Tailwind v4, next-intl, Playwright |
 | **[bora](https://github.com/edudiaspf18/bora)** | Plataforma multi-loja de cardápio digital e pedidos, com autenticação, banco relacional e CI. | Next.js 15, TypeScript, PostgreSQL, Drizzle, Zod, Vitest, Playwright |
-| **[winner-tech](https://github.com/edudiaspf18/winner-tech)** | Site institucional da Winner Tech, com animações de rolagem e SEO. | Next.js, React, TypeScript, GSAP, Lenis |
-| **[lp-esther-duarte](https://github.com/edudiaspf18/lp-esther-duarte)** | Landing de nutrição online com SEO, GA4, cookies e agendamento por WhatsApp. | Next.js, TypeScript, Tailwind, Playwright |
-| **[lp-evelyn-rafaela](https://github.com/edudiaspf18/lp-evelyn-rafaela)** | Landing de nutrição com foco em conversão e deploy documentado. | Next.js, TypeScript, Tailwind, Playwright |
-| **[charles-veiculos-landing](https://github.com/edudiaspf18/charles-veiculos-landing)** | Landing de seminovos em Anápolis, GO. | Next.js, TypeScript, Tailwind |
+| **[winner-tech](https://github.com/edudiaspf18/winner-tech)** · [site](https://winnertecnologia.com.br) | Site institucional da Winner Tech: sistemas próprios (Zelo, Alfa, Lume e Laço) e sites sob medida. | Next.js 16, React 19, TypeScript, Tailwind v4, GSAP, Three.js |
+| **[lp-esther-duarte](https://github.com/edudiaspf18/lp-esther-duarte)** · [site](https://lp-esther-duarte.vercel.app) | Landing de nutrição online com SEO, GA4, cookies e agendamento por WhatsApp. | Next.js, TypeScript, Tailwind, Playwright |
+| **[lp-evelyn-rafaela](https://github.com/edudiaspf18/lp-evelyn-rafaela)** · [site](https://lp-evelyn-rafaela.vercel.app) | Landing de nutrição com foco em conversão e deploy documentado. | Next.js, TypeScript, Tailwind, Playwright |
+| **[charles-veiculos-landing](https://github.com/edudiaspf18/charles-veiculos-landing)** · [site](https://charles-veiculos.vercel.app) | Landing de seminovos em Anápolis, GO. | Next.js, TypeScript, Tailwind |
 
 ## Experiência
 
@@ -70,9 +71,25 @@ Comecei pela base: montagem de computadores, redes e suporte técnico. Cinco ano
 | **Estudando agora** | TypeScript, Next.js, React Native, Claude API, Agent SDK |
 | **Noções** | Power BI, Office, C |
 
+## Produtos em desenvolvimento
+
+| Produto | O que é | Stack |
+| :--- | :--- | :--- |
+| **Zelo** | Sistema para oficinas e estéticas automotivas: entrada do veículo com fotos, orçamento por link, ordem de serviço, nota fiscal e app Android. | Laravel, React, TypeScript, PostgreSQL, Expo |
+| **Lume** | Gestão para salão de beleza: agenda, cobrança e horário marcado pelo link da bio. | PHP, PostgreSQL, PWA |
+| **Laço** | Fidelidade white-label com app do cliente e do frentista, painel admin e VIP via Pix. | Next.js, Expo, Fastify, Prisma, PostgreSQL |
+| **Selo** | Cartão fidelidade digital na Apple e na Google Wallet, com painel do lojista. Protótipo. | Figma |
+| **Caminu** | App acadêmico de roteiros de viagem com IA, acessível para PcD e pet friendly. | React Native, TypeScript |
+
 ## Projetos para clientes
 
-Laço (fidelidade white-label para rede de postos, app mobile e painel), Unidas Express (consulta de cobertura e painel administrativo), Ellora Collection (e-commerce WooCommerce com Pix), Dra. Cecília Fontoura (landing de biomedicina estética) e Caminu (app acadêmico de roteiros com IA em React Native). Código fechado por contrato.
+- [**Inutre**](https://inutre.com): e-commerce de cosméticos e suplementos, manutenção contínua (WordPress, WooCommerce).
+- [**Aliança Móveis**](https://alianca.winnertecnologia.com.br): catálogo de móveis para escritório com orçamento pelo WhatsApp.
+- [**Unidas Express**](https://unidasexpress.com.br): consulta de cobertura e painel administrativo (PHP).
+- **Ellora Collection:** e-commerce WooCommerce com Pix.
+- **Dra. Cecília Fontoura:** landing de biomedicina estética.
+
+Código fechado por contrato.
 
 ## GitHub
 
@@ -86,6 +103,6 @@ Laço (fidelidade white-label para rede de postos, app mobile e painel), Unidas 
 
 <br />
 
-Front-End Web Developer based in Anápolis, Brazil. I build landing pages, websites, e-commerce stores and web products for real clients, from Figma to production code. Daily stack: HTML, CSS, JavaScript, React, Tailwind CSS, PHP and WordPress. Currently deepening TypeScript and Next.js, and studying AI engineering with Claude Code, the Claude API and the Agent SDK. Junior Front-End Developer at Winner Tecnologia since March 2025 and a Software Engineering student (5th semester, expected June 2028). Portuguese native, basic English.
+Front-End Web Developer based in Anápolis, Brazil. I build landing pages, websites, e-commerce stores and web products for real clients, from Figma to production code. Daily stack: HTML, CSS, JavaScript, React, Tailwind CSS, PHP and WordPress. Building in-house products (Zelo, Lume, Laço) at Winner Tech. Currently deepening TypeScript and Next.js, and studying AI engineering with Claude Code, the Claude API and the Agent SDK. Junior Front-End Developer at Winner Tecnologia since March 2025 and a Software Engineering student (5th semester, expected June 2028). Portuguese native, basic English.
 
 </details>
